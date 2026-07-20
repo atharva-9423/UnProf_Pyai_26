@@ -6,7 +6,7 @@
 [![Python Version](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![LangChain](https://img.shields.io/badge/LangChain-LCEL-green?style=for-the-badge&logo=langchain&logoColor=white)](https://python.langchain.com/)
-[![Google Gemini](https://img.shields.io/badge/Google%20Gemini-1.5%20Flash-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://aistudio.google.com/)
+[![Google Gemini](https://img.shields.io/badge/Google%20Gemini-3.5%20Flash-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://aistudio.google.com/)
 [![FAISS](https://img.shields.io/badge/FAISS-Vector%20DB-red?style=for-the-badge&logo=facebook&logoColor=white)](https://github.com/facebookresearch/faiss)
 
 *The polished, production-ready UI — upload any PDF or TXT file and instantly chat with it.*
@@ -45,7 +45,7 @@ Day 26 is the ultimate polish of our Streamlit chatbot. We upgraded from a simpl
 ## 📁 Project Structure
 
 ```text
-day26/
+UnProf_Pyai_26/
 ├── app.py               # The complete Streamlit application
 ├── requirements.txt     # Python dependencies
 ├── README.md            # This file
@@ -57,7 +57,6 @@ day26/
 
 ### 1. Install Dependencies
 ```bash
-cd day26
 pip install -U -r requirements.txt
 ```
 
